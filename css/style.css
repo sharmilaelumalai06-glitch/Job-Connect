@@ -126,14 +126,14 @@
 .whycontact{
     position: absolute;
     top: 650px;
-    left: 600px;
+    left: 550px;
     width: 500px;
     padding: 20px;
 }
 .contactform{
     position: absolute;
     top: 80px;
-    left: 750px;
+    left: 650px;
     width: 400px;
     padding: 20px;
 }
@@ -143,12 +143,12 @@
    gap: 50px;
    position: absolute;
    top: 230px;
-   left: 30px;
+   left: 50px;
 }
 .apply{
     position: absolute;
     top: 250px;
-    left: 450px;
+    left: 350px;
     border: 1px solid #ccc;
     width: 400px;
     padding: 20px;
